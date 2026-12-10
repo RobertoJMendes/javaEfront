@@ -4,6 +4,7 @@ import App from './appCadastrar/App.jsx'
 import Listar from '../src/listar/Listar.jsx'
 import Visualizar from '../src/visualizar/Visualizar.jsx'
 import Editar from './editar/Editar.jsx'
+import './index.css'
 
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 
